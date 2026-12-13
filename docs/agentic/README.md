@@ -1,8 +1,9 @@
 # Agentic Engineering: the GreenPrint workflow
 
 GreenPrint is small on purpose. The app is a working example; the main product is the way it is
-built. Coding agents (Claude Code, Codex, Gemini CLI) do most of the typing, so the repository is
-engineered for them: its text tells them what to do, hooks stop what they must never do, and gates
+built. Coding agents (Claude Code, Codex, Gemini CLI) write the code and tests; the human owns the
+architecture (ADRs), specs, guard hooks, quality gates and review. So the repository is
+engineered for the agents: its text tells them what to do, hooks stop what they must never do, and gates
 check the result. This page describes that workflow as it runs every day across a production
 Kotlin Multiplatform app, a machine-setup repository and this demo, and shows where each part lives
 in this repository so it can be copied.
