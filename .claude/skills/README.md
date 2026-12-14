@@ -16,5 +16,4 @@ attention.
 
 ¹ From [mmiani/kotlin-kmp-claude-agent-skills](https://github.com/mmiani/kotlin-kmp-claude-agent-skills),
 Copyright 2026 Mariano Miani, under the Apache License 2.0 ([`LICENSE-APACHE-2.0.txt`](LICENSE-APACHE-2.0.txt)).
-Modified here: cross-references to skills this repository does not ship were removed or
-redirected, and the review skill's `name` matches its folder.
+GreenPrint condensed all five skills, adapted their triggers and references, and matched the review skill name to its folder.
