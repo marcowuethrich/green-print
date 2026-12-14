@@ -7,15 +7,16 @@
 [![Platforms](https://img.shields.io/badge/platforms-Android%20·%20iOS%20·%20Desktop%20·%20Web-3ddc84)](#run-it)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**A small Kotlin Multiplatform app, and a template for building software with coding agents.**
+**A template for agentic engineering, shown on a small Kotlin Multiplatform app built entirely by coding agents.**
 
 GreenPrint keeps track of your houseplants room by room, and lays each room out as a top-down
 blueprint where you drag every plant to where it really stands. One Compose codebase runs on
 Android, iOS, desktop and the web, works offline, and syncs with a Quarkus server.
 
 The app is deliberately small. The interesting part is *how* it is built: agents (Claude Code,
-Codex, Gemini CLI) write most of the code inside a repository engineered for them, with a short
-instruction map, project skills, a guard hook, zero-findings gates and self-hosted CI.
+Codex, Gemini CLI) write the code and tests inside a repository engineered for them, with a short
+instruction map, project skills, a guard hook, zero-findings gates and self-hosted CI. The human
+side owns the architecture (ADRs), the specs, the guard hooks, the quality gates and the review.
 → **[The agentic engineering workflow](docs/agentic/README.md)**
 
 <p align="center">
